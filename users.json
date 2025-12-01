@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "gender": "female",
+      "name": { "title": "Ms", "first": "Margarethe", "last": "Kellner" },
+      "location": {
+        "street": { "number": 3007, "name": "Waldstraße" },
+        "city": "Menden (Sauerland)",
+        "state": "Schleswig-Holstein",
+        "country": "Germany",
+        "postcode": 74654,
+        "coordinates": { "latitude": "-49.8938", "longitude": "49.9994" },
+        "timezone": {
+          "offset": "+2:00",
+          "description": "Kaliningrad, South Africa"
+        }
+      },
+      "email": "margarethe.kellner@example.com",
+      "login": {
+        "uuid": "a6e84f8e-b1a6-4f70-9859-3067c3a6021d",
+        "username": "purpleelephant115",
+        "password": "fender",
+        "salt": "fPA7Db2F",
+        "md5": "e2c9f6efb00a0dbfd159df8fc63d870d",
+        "sha1": "5f6c5b071fc18008399c3749cfa67be78bab8e40",
+        "sha256": "9572614780e2eac8bec45f576ec03fc4dc6f28b3bd6ddc6a8ba24057249dfe4c"
+      },
+      "dob": { "date": "1969-06-23T17:35:44.992Z", "age": 56 },
+      "registered": { "date": "2012-03-26T14:31:38.067Z", "age": 13 },
+      "phone": "0263-0108346",
+      "cell": "0171-3675428",
+      "id": { "name": "SVNR", "value": "54 230669 K 724" },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/women/75.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/women/75.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/women/75.jpg"
+      },
+      "nat": "DE"
+    }
+  ],
+  "info": {
+    "seed": "e2cfb59d606c0160",
+    "results": 1,
+    "page": 1,
+    "version": "1.4"
+  }
+}
